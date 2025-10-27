@@ -1,0 +1,106 @@
+/* ===== General Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== Body Styling ===== */
+body {
+  background: linear-gradient(135deg, #06121c, #172f30);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+  padding: 20px;
+}
+
+/* ===== Headings and Paragraphs ===== */
+h1 {
+  margin: 20px 0;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+p {
+  margin: 10px 0;
+  font-size: 1rem;
+}
+
+/* ===== Form Styling ===== */
+.form {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 25px 30px;
+  margin-top: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.guessField {
+  padding: 10px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  width: 150px;
+  text-align: center;
+}
+
+.guessSubmit {
+  margin-left: 10px;
+  padding: 10px 15px;
+  background-color: #6237d0;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  color: white;
+}
+
+.guessSubmit:hover {
+  background-color: #2d00d0;
+  transform: scale(1.05);
+}
+
+/* ===== Results Section ===== */
+.reslutParas {
+  margin-top: 25px;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 15px 20px;
+  border-radius: 10px;
+}
+
+.lowOrHi {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.4rem;
+  }
+
+  .form {
+    width: 90%;
+  }
+
+  .guessField {
+    width: 100px;
+  }
+}

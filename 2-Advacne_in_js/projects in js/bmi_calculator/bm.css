@@ -1,0 +1,20 @@
+body{
+    background-color: rgb(162, 255, 246);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    background-color: antiquewhite;
+    padding: 30px;
+    border: solid rgb(254, 183, 75) 2px;
+    border-radius: 30px;
+
+
+}
+.button{
+    padding: 10px 10px;
+    background-color: #A1FCF6;
+    border: black solid 1px;
+    border-radius: 5px;
+}

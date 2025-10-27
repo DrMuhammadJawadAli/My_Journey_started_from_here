@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<button id="orange">Orange</button>
+<button id="green">green</button>
+</body>
+<script>
+
+// document.getElementById("orange").onclick = function () {
+//     document.body.style.backgroundColor = `orange`
+// }
+// document.getElementById("green").onclick = function () {
+//     document.body.style.backgroundColor = `green`
+// }
+
+function clickHandler(color) {
+
+// when we return the function it have the closure and have the access , 
+
+// A closure happens when an inner function remembers variables from its outer function’s scope, even after the outer function has finished executing.
+//  clickHandler takes a parameter color.
+
+// It returns a new function that sets the background color using that color.
+
+// When you call clickHandler('orange'), it returns a new function that remembers that color was 'orange'.
+
+// That’s the closure — the returned function still has access to the color variable even though clickHandler() has finished running.
+
+    return function(){
+        document.body.style.backgroundColor = `${color}`
+    }
+}
+document.getElementById('orange').onclick = clickHandler('orange')
+document.getElementById('green').onclick = clickHandler('green')
+</script>
+</html>

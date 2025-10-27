@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+</body>
+<script>
+    // let promise = new Promise((resolve, reject) => {
+    //     console.log('I am a Promise');
+    //     reject("got resolved")
+    // })
+//////////////////////////////////
+    // function getData(dataId, GetNextData) {
+    //     return new Promise((resolve, reject) => {
+    //         setTimeout(() => {
+    //             console.log("data", dataId);
+    //             resolve("success")
+    //             if (GetNextData) {
+    //                 getNextData()
+    //             }
+    //         }, 5000)
+    //     });
+    // }
+    ///////////////////////////
+    ///my promise 
+
+
+
+    const myOwnPro = ()=>{
+        // for the promoise you need the resolve and reject
+return new Promise((resolve , reject)=>{
+    setTimeout(()=>{
+        console.log("I am a Promise");
+        //   resolve("The Data is got succesfully")
+          reject("Error")
+    },2000)
+})
+    }
+    const proState = myOwnPro()
+    proState.then((res)=>{
+        console.log("Prmoised Fullfilled", res);
+            });
+    proState.catch((err)=>{
+        console.log('Prmoise to War Gaya', err);
+        
+    })
+
+</script>
+
+</html>

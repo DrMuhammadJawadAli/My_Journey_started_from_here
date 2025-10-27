@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Events</title>
+    <style>
+        body {
+            background-color: #292828;
+            color: whitesmoke;
+            display: flex;
+            justify-content: start;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+    <ul id="block">
+        <li>
+            <img src="https://cdn.pixabay.com/photo/2016/02/05/15/12/one-1181083_1280.png" id="one" height="100px" />
+        </li>
+        <li>
+            <img src="https://images.unsplash.com/photo-1759403492542-956af63acf35?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwcm9maWxlLXBhZ2V8MXx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=60&w=500"
+                id="twoSparrow" height="100px" />
+        </li>
+        <li>
+            <img src="https://images.unsplash.com/photo-1759403117912-94e07f918cf3?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwcm9maWxlLXBhZ2V8M3x8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=60&w=500"
+                id="threeFrog" height="100px" />
+        </li>
+        <li>
+            <img src="https://images.unsplash.com/photo-1753690889717-e13fee986586?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwcm9maWxlLXBhZ2V8MTJ8fHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=500"
+                id="fourBird" height="100px" />
+        </li>
+        <a style="color: white" id="link" href="https://www.google.com/">Google</a>
+    </ul>
+</body>
+<script>
+    // document.getElementById('one').addEventListener( 'click' , function (e){
+    //     console.log('THE FIRST BUTTON IS CLICKED')
+
+    // }, true)
+    // document.getElementById('block').addEventListener( 'click' , function (e){
+    //     console.log('the outer part of the block ul')
+
+    // }, true)
+    // output of this code is =
+    // the outer part of the block ul
+    // THE FIRST BUTTON IS CLICKED "
+
+    // this one is the capturing propogation of the events "
+    // bahir sa andar
+
+    // when we add the outer part of the bubble will clicked
+
+    // *************************** //
+    // we need to learn the
+    // type , timestamp , defaultPrevented , target ,
+    //  toElement , srcElement , currentTarget,
+    //  clientX , clientY , screenX , screenY
+    // altKey , ctrlKey , shiftKey , keyCode
+
+    // Event propogation...
+    // Event bubling
+    // Event capturing
+
+    // document.getElementById("one").addEventListener(
+    //     "click",
+    //     function (e) {
+    //         console.log("THE FIRST BUTTON IS CLICKED");
+    //     },
+    //     false
+    // );
+    // document.getElementById("block").addEventListener(
+    //     "click",
+    //     function (e) {
+    //         console.log("the outer part of the block ul");
+    //     },
+    //     false
+    // );
+    // document.getElementById('link').addEventListener('click',
+    //     function (e) {
+    //         e.preventDefault() // prevent of default
+    //         e.stopPropagation() // stop it from bubble propgation
+    //         console.log('goggle is clicked');
+
+    //     }
+    // )
+
+    // output of the false one is =
+
+    //  THE FIRST BUTTON IS CLICKED
+    // the outer part of the block ul
+
+    // means the bubling is on andar sa bahir is bubbling
+    // this one is the defalut method if you did'not mentioned the false its bydefault is false
+
+
+
+
+
+    document.querySelector('#block').addEventListener('click' ,function(e){
+        
+            console.log(e.target.tagName);
+            if (e.target.tagName === "IMG") {
+                console.log(e.target.id);
+             let removeIt = e.target.parentNode
+             removeIt.remove();   
+            }
+            
+
+
+}
+    )
+</script>
+
+</html>

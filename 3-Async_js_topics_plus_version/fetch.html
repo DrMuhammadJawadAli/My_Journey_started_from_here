@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fetch Method</title>
+  </head>
+  <body>
+    <script>
+      const URL = 'https://catfact.ninja/breeds?limit=1';
+
+      const getFact = async () => {
+        console.log("getting data...");
+
+        let response = await fetch(URL);
+        console.log(response);
+        
+        let data = await response.json();
+        console.log(data)};
+      getFact();
+     
+      
+    </script>
+  </body>
+</html>

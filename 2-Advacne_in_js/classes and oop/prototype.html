@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    </body>
+<script>// let myName = 'jawad           '
+
+// console.log(myName.trueLength());
+
+let myHero = ["thor", "iron man", "captin america"];
+
+let heroPower = {
+  thor: "hammer",
+  ironman: " thier mind",
+  captainAmerica: " there willpower",
+  spiderMan: " sling",
+
+  getSpiderPower: function () {
+    console.log(`spidy power is ${this.spiderMan}`);
+  },
+};
+Object.prototype.jawad = function () {
+  console.log(`jawad is present in all objects`);
+};
+Array.prototype.jawadGi = function(){
+    console.log(`jawadgi said hello form the array`);
+    
+}
+// heroPower.jawad();// and here we gave the method to the object so in that way every datatype can access this method. 
+// myHero.jawad()
+myHero.jawadGi()// here is we gave a method to the array 
+
+console.log(myHero);
+console.log(heroPower);
+
+
+</script>
+    </html>

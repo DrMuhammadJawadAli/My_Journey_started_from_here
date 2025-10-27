@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: #212121; color: #fff;">
+    <ul class="language">
+        <li>Type script</li>
+    </ul>
+</body>
+<script>
+    // make the function to add the langauges 
+    function addLang(languages){
+       const li = document.createElement('li')
+       li.innerHTML = `${languages}`
+      document.querySelector('.language').appendChild(li)
+    }
+    addLang("java")
+    addLang("python")
+    addLang("c++")
+    addLang("Javascript")
+
+// remove 
+
+// const lastLang = document.querySelector('li:last-child')
+// lastLang.remove()
+
+function removeLangLast(){
+    const lastLang = document.querySelector('li:last-child')// select the element
+    lastLang.remove() // remove the element 
+    // const li = document.querySelector('li')
+    // if (li === langauges) {
+    // } else {
+    //     console.log("check the name again");
+        
+    // }
+  
+}
+// removeLangLast()
+// removeLangLast()
+
+// my own function which is not working because the selction is not right and the mothod of removeing is not working
+
+{function removeLang(languages){
+       const li = document.removeChild('li')
+    
+       if (li === `${languages}`) {
+         document.querySelector('.language').remove()
+    } else{
+        console.log("you language is missing or other error");
+        }}
+        removeLang("Javascript")}
+ 
+</script>
+</html>

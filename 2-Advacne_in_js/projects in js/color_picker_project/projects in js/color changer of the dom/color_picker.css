@@ -1,0 +1,52 @@
+
+.main-heading{
+    display: block;
+    justify-content: center;
+    justify-items: center;
+    text-align: center;
+}
+.descrption{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    
+    height: 20vh;
+    width: 60vw;
+    background-color: aliceblue;
+    border: solid black 2px;
+    
+}
+.button{
+    height: 100px;
+    width: 100px;
+    border: solid black 2px;
+    margin: 5px 5px;
+    
+}
+.main-container{
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#yellow{
+    background-color: yellow;
+}
+#black{
+    background-color: black;
+    border: 2px solid white;
+}
+#blue{
+    background-color: blue;
+}
+#red{
+    background-color: red;
+}
+body{
+    display: block;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+}
